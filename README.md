@@ -73,3 +73,7 @@ This repository describes a selected part of the NOVIKO product. It does not con
 ## Working code
 
 [Social metrics normalizer](metrics/README.md) validates mapped data from Instagram and TikTok. It includes a CLI, synthetic example and unit tests. It does not connect to platform APIs.
+
+## License and contributions
+
+The standalone metrics utility is MIT licensed in [metrics/LICENSE](metrics/LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). The proprietary NOVIKO application is excluded.
