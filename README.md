@@ -63,3 +63,9 @@ Product and technical specifications have been prepared for the school, project 
 ## About this repository
 
 This repository describes a selected part of the NOVIKO product. It does not contain the proprietary application source code.
+
+## Design documents
+
+- [Research design](docs/research-design.md)
+- [Project Brain design](docs/project-brain-design.md)
+- [Development status](docs/implementation-status.md)
