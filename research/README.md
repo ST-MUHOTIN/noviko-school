@@ -25,3 +25,16 @@ python3 -m unittest -v
 The prototype uses templates. It does not browse, call an AI model, collect evidence or validate competitors. The broader Deep Research workflow is a product design. Example data is synthetic.
 
 The code in this directory is available under the [MIT license](LICENSE).
+
+## Evidence records
+
+`evidence.validate_evidence` validates a claim, its kind and optional source URL. Observations require an HTTP(S) source. Every returned record remains pending review. URL validation does not verify source accuracy or accessibility.
+
+```python
+from evidence import validate_evidence
+
+record = validate_evidence({
+    "claim": "Learners may prefer short lessons",
+    "kind": "hypothesis",
+})
+```
