@@ -69,3 +69,7 @@ This repository describes a selected part of the NOVIKO product. It does not con
 - [Research design](docs/research-design.md)
 - [Project Brain design](docs/project-brain-design.md)
 - [Development status](docs/implementation-status.md)
+
+## Working code
+
+[Social metrics normalizer](metrics/README.md) validates mapped data from Instagram and TikTok. It includes a CLI, synthetic example and unit tests. It does not connect to platform APIs.
