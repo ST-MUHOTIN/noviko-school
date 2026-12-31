@@ -85,3 +85,14 @@ The standalone metrics utility is MIT licensed in [metrics/LICENSE](metrics/LICE
 ## Validation
 
 The project owner reports that 62 people tested the NOVIKO application. This count is self-reported and does not represent adoption of the public code. See [validation notes](docs/validation.md).
+
+## Installable Python package
+
+The [noviko-research package](PACKAGE.md) exposes research planning, evidence validation, competitor ranking and metrics normalization through a Python API and CLI.
+
+```bash
+python -m pip install .
+noviko-research report examples/research-report.json
+```
+
+Install from this repository checkout. The package is not published to PyPI. Examples use synthetic data and all reports require review.
