@@ -107,3 +107,7 @@ python examples/demo.py
 ```
 
 See [0.1.0 release notes](RELEASE_NOTES_0.1.0.md). The demo uses synthetic data and does not call external services.
+
+## Help wanted
+
+Developers are welcome to try the package, review the JSON formats, or contribute fixes. [Share feedback or find a starting task](https://github.com/ST-MUHOTIN/noviko-school/issues/1).
