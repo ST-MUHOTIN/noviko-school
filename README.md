@@ -1,2 +1,65 @@
-# noviko-school
-Mobile-first learning platform with AI-powered social media research and project analytics
+# NOVIKO
+
+**A mobile-first learning platform for social media projects**
+
+![Focus](https://img.shields.io/badge/Focus-Education%20%26%20Analytics-1677FF)
+![Status](https://img.shields.io/badge/Status-Product%20Specifications-00A8B5)
+![Platforms](https://img.shields.io/badge/Integrations-Instagram%20%7C%20TikTok-7C4DFF)
+
+NOVIKO brings learning, project management and audience research into one workspace. Its product design helps learners move from a lesson to a real project, understand their audience, and turn research into an actionable content plan.
+
+## The school
+
+Courses and lessons are designed to connect practical learning with individual projects. Learners can return to their materials and apply what they learn in a dedicated project workspace.
+
+## The project workspace
+
+| Module | Purpose |
+| --- | --- |
+| School | Courses and lessons |
+| Projects | Separate goals, context and materials |
+| Analytics | Audience, market and competitor research |
+| Project Brain | Structured project knowledge and confirmed decisions |
+| Content | Content planning and preparation |
+| Packaging | Project positioning and presentation |
+| Statistics | Period comparisons and reporting |
+
+## Research and search
+
+The proposed research workflow starts with a project brief and an audience hypothesis. It breaks the research into focused questions, gathers available evidence and synthesizes findings into a strategy. Project Brain provides context to later tools. Users review important decisions and can revise hypotheses as evidence changes.
+
+```mermaid
+flowchart TD
+    A["Project brief"] --> B["Research questions"]
+    B --> C["Evidence and analysis"]
+    C --> D["Strategy review"]
+    D --> E["Project Brain"]
+    E --> F["Content and reporting"]
+```
+
+## Instagram and TikTok
+
+The integration design uses separate platform adapters. Planned capabilities include authorized account connection, retrieval of permitted metrics and content, and analysis to support recommendations. Available features depend on platform API policies, account type and approved permissions. External publishing requires explicit user approval.
+
+## Development status
+
+Product and technical specifications have been prepared for the school, project workspaces, analytics, content, promotion, statistics and project knowledge. These documents describe intended screens and module relationships. Working Instagram and TikTok integrations have not been verified in this public description.
+
+## Roadmap
+
+- Validate the school and project navigation with users.
+- Define adapter permissions and data contracts for each platform.
+- Implement and test authorized integration flows.
+- Verify metric provenance and reporting against source data.
+
+## Engineering principles
+
+- Isolate data between projects.
+- Protect credentials and request only necessary permissions.
+- Separate measured data from AI interpretations.
+- Mark missing data explicitly and preserve source context.
+- Require user approval for external publishing.
+
+## About this repository
+
+This repository describes a selected part of the NOVIKO product. It does not contain the proprietary application source code.
