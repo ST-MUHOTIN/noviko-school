@@ -77,3 +77,7 @@ This repository describes a selected part of the NOVIKO product. It does not con
 ## License and contributions
 
 The standalone metrics utility is MIT licensed in [metrics/LICENSE](metrics/LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). The proprietary NOVIKO application is excluded.
+
+## Deep Research prototype
+
+[Research planner](research/README.md) turns a brief into initial questions for review. The prototype uses templates and does not collect evidence or run an AI research agent. Its code is MIT licensed.
