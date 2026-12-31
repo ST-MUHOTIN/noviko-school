@@ -19,3 +19,7 @@ This repository contains selected design documentation for NOVIKO School. Instag
 
 ## Maintenance
 Track proposed changes through issues and pull requests. Record actual changes and their rationale when they occur.
+
+## Public code added
+
+The `metrics` directory contains a standalone Python normalizer, sample data and unit tests. It accepts already mapped metrics and does not connect to social APIs. A GitHub Actions workflow is configured to run the tests.
