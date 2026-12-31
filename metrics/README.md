@@ -23,3 +23,7 @@ This utility accepts already mapped data. It does not connect to platform APIs, 
 ## Example
 
 The included example uses synthetic data.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
