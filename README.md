@@ -81,3 +81,7 @@ The standalone metrics utility is MIT licensed in [metrics/LICENSE](metrics/LICE
 ## Deep Research prototype
 
 [Research planner](research/README.md) turns a brief into initial questions for review. The prototype uses templates and does not collect evidence or run an AI research agent. Its code is MIT licensed.
+
+## Validation
+
+The project owner reports that 62 people tested the NOVIKO application. This count is self-reported and does not represent adoption of the public code. See [validation notes](docs/validation.md).
