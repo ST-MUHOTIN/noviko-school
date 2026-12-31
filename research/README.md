@@ -38,3 +38,7 @@ record = validate_evidence({
     "kind": "hypothesis",
 })
 ```
+
+## Competitor candidates
+
+`competitors.rank_candidates` sorts candidates by three reviewer-supplied scores from 0 to 5: audience fit, offer similarity and market overlap. Scores have equal weight. Incomplete candidates appear last with `needs_review` set. The ranking does not discover competitors or establish their market strength.
