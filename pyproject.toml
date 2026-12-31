@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noviko-research"
+version = "0.1.0"
+description = "Local research planning and social metrics utilities"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "PACKAGE.md"
+
+[project.scripts]
+noviko-research = "noviko_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
