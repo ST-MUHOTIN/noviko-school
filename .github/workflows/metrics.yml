@@ -1,0 +1,25 @@
+name: Metrics unit tests
+
+on:
+  push:
+    paths:
+      - 'metrics/**'
+      - '.github/workflows/metrics.yml'
+  pull_request:
+    paths:
+      - 'metrics/**'
+      - '.github/workflows/metrics.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+        working-directory: metrics
