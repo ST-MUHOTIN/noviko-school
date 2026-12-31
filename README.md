@@ -96,3 +96,14 @@ noviko-research report examples/research-report.json
 ```
 
 Install from this repository checkout. The package is not published to PyPI. Examples use synthetic data and all reports require review.
+
+## Demo and release notes
+
+Run the local synthetic demo after installation.
+
+```bash
+python -m pip install .
+python examples/demo.py
+```
+
+See [0.1.0 release notes](RELEASE_NOTES_0.1.0.md). The demo uses synthetic data and does not call external services.
