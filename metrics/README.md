@@ -27,3 +27,14 @@ The included example uses synthetic data.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Batch processing
+
+Read one JSON object per line and write normalized JSON Lines to stdout:
+
+```bash
+cd metrics
+python3 batch.py < records.jsonl > normalized.jsonl
+```
+
+Blank lines are skipped. Invalid records are reported to stderr with their line numbers. Valid records are still written, and the process exits with status 1 if any record failed. Do not treat partial output as a complete import.
