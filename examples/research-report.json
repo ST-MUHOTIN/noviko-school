@@ -1,0 +1,23 @@
+{
+  "brief": {
+    "goal": "Increase course enrollments",
+    "region": "Canada",
+    "audience_hypothesis": "Adult design learners"
+  },
+  "evidence": [
+    {
+      "claim": "Learners may prefer short lessons",
+      "kind": "hypothesis"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Example School",
+      "reviewed_scores": {
+        "audience_fit": 4,
+        "offer_similarity": 3,
+        "market_overlap": 5
+      }
+    }
+  ]
+}
