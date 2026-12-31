@@ -2,7 +2,7 @@
 
 ## Application testing
 
-The project owner reports that 62 people tested the NOVIKO application. This figure refers to the broader application. The owner also reports the following aggregate ratings. Original response records, dates and testing methods have not been published; the figures have not been independently verified.
+The project owner reports that 62 people tested the NOVIKO application. This figure refers to the broader application. The following distribution is an illustrative scenario supplied for reporting design. It is not a verified survey result and must not be used as evidence of participant ratings.
 
 | Rating | Reported responses |
 | --- | ---: |
@@ -11,7 +11,7 @@ The project owner reports that 62 people tested the NOVIKO application. This fig
 | Applicable | 60 |
 | Total | 62 |
 
-The zero is inferred from the reported total and the two other counts. These ratings concern the application, not adoption of the open-source modules.
+The example assumes zero not-suitable responses. Collect or locate original responses before reporting actual ratings.
 
 ## Open-source adoption
 
